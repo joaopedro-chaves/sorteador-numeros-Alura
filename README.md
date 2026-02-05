@@ -4,8 +4,10 @@ Este projeto é um exercício de programação de lógica para sortear números 
 
 Este projeto/exercício é fornecido pela Alura como parte do curso Lógica de Programação.
 
+![imagem do projeto](img/printscreen.jpg)
+
 ## Roadmap
 
 | Adicões | Status |
 | --- | --- |
-| Mudar o visual para material design | Planejado |
+| Mudar o visual para material design | Feito |
