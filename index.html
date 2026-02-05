@@ -9,51 +9,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sorteador de números moderno e intuitivo baseado no Material Design 3.">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <title>Sorteador de números</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style/style.css">
+    <title>Sorteador</title>
 </head>
 
 <body>
-    <div class="container">
-        <div class="container__conteudo">
+    <main class="container">
+        <section class="container__conteudo">
             <div class="container__informacoes">
-                <div class="container__texto">
-                    <h1>Sorteador<span class="container__texto-azul"> de números</span></h1>
+                <header class="container__texto">
+                    <h1>Sorteador de Números</h1>
+                    <p class="texto__paragrafo">
+                        Escolha o intervalo e a quantidade para sortear.
+                    </p>
+                </header>
+
+                <div class="container__campos">
+                    <div class="container__campo">
+                        <label for="quantidadeNumeros" class="texto__paragrafo">Quantidade de números</label>
+                        <input class="container__input" id="quantidadeNumeros" type="number" min="1"
+                            placeholder="Ex: 5">
+                    </div>
 
                     <div class="container__campo">
-                        <label class="texto__paragrafo">Quantidade de números</label>
-                        <input class="container__input" id="quantidadeNumeros" type="number" min="1">
+                        <label for="numeroInicial" class="texto__paragrafo">Do número</label>
+                        <input class="container__input" id="numeroInicial" type="number" min="0" placeholder="0">
                     </div>
-                    
+
                     <div class="container__campo">
-                        <label class="texto__paragrafo">Do número</label>
-                        <input class="container__input" id="numeroInicial" type="number" min="1">
+                        <label for="numeroFinal" class="texto__paragrafo">Até o número</label>
+                        <input class="container__input" id="numeroFinal" type="number" min="1" placeholder="100">
                     </div>
-                    
-                    <div class="container__campo">
-                        <label class="texto__paragrafo">Até o número</label>
-                        <input class="container__input" id="numeroFinal" type="number" min="1">
-                    </div>
-                </div>
-                
-                <div class="chute container__botoes">
-                    <button onclick="sortear()" id="btn-sortear" class="container__botao-habilitado">Sortear</button>
-                    <button onclick="reiniciar()" id="btn-reiniciar" class="container__botao-desabilitado" >Reiniciar</button>
                 </div>
 
-                <div class="container__texto" id="resultado">
-                    <label class="texto__paragrafo">Números sorteados:  nenhum até agora</label>
+                <div class="container__botoes">
+                    <button onclick="sortear()" id="btn-sortear" class="container__botao-habilitado">
+                        <span>Sortear</span>
+                    </button>
+                    <button onclick="reiniciar()" id="btn-reiniciar" class="container__botao-desabilitado">
+                        <span>Reiniciar</span>
+                    </button>
+                </div>
+
+                <div id="resultado" aria-live="polite">
+                    <p class="texto__paragrafo">Números sorteados: nenhum até agora</p>
                 </div>
             </div>
+        </section>
+    </main>
 
-            <img src="./img/ia.png" alt="Uma pessoa com capacete de astronauta" class="container__imagem-pessoa" />
-        </div>
-    </div>
-
-    <script src="app.js" defer></script>
+    <script src="js/app.js" defer></script>
 </body>
 
 </html>
